@@ -1,0 +1,33 @@
+@charset "UTF-8";
+
+:root {
+  --base-font-family: 'Gothic A1', sans-serif;
+  --base-font-color: #333333;
+  --color-main: #4169e1;
+  --bg-color: #fafafa;
+  --color-white: #ffffff;
+}
+
+
+body {
+  background-color: var(--bg-color);
+  font-family: var(--base-font-family);
+  font-size: 16px;
+  color: var(--base-font-color);
+}
+
+a { text-decoration: none; color: inherit; }
+h1 { 
+  padding: 50px 0 20px; 
+  font-size: 40px; 
+  font-weight: 700; 
+  color: var(--color-main); 
+}
+
+.imgBox { 
+  width: 200px; 
+  height: 200px; 
+  background-position: center; 
+  background-repeat: no-repeat;
+  background-size: cover;
+}
